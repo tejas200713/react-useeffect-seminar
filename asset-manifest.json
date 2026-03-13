@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/react-useeffect-seminar/static/css/main.44ce1f61.css",
+    "main.js": "/react-useeffect-seminar/static/js/main.f20d6f74.js",
+    "static/js/453.ca62f579.chunk.js": "/react-useeffect-seminar/static/js/453.ca62f579.chunk.js",
+    "index.html": "/react-useeffect-seminar/index.html",
+    "main.44ce1f61.css.map": "/react-useeffect-seminar/static/css/main.44ce1f61.css.map",
+    "main.f20d6f74.js.map": "/react-useeffect-seminar/static/js/main.f20d6f74.js.map",
+    "453.ca62f579.chunk.js.map": "/react-useeffect-seminar/static/js/453.ca62f579.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.44ce1f61.css",
+    "static/js/main.f20d6f74.js"
+  ]
+}
